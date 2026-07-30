@@ -12,12 +12,12 @@ require 'open-uri'
 
 FEED_URL = 'https://www.brunoarueira.com/feed.xml'
 README_FILE = 'README.md'
-LATEST_BLOG_POSTS_REGEX = /^<!-- blog starts -->.*<!-- blog ends -->$/im.freeze
+LATEST_BLOG_POSTS_REGEX = /^<!-- blog starts -->.*<!-- blog ends -->$/im
 
 def blog_entries
   entries = []
 
-  URI.open(FEED_URL) do |rss|
+  URI.open(FEED_URL, 'User-Agent' => 'brunoarueira-readme/1.0') do |rss|
     feed = RSS::Parser.parse(rss)
 
     feed.items.each do |item|
