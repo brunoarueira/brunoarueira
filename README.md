@@ -9,6 +9,8 @@ My name is Bruno, welcome to my self readme ;)
 
 ## Latest blog posts
 <!-- blog starts -->
+[Reducing the Bus Factor with AI-Assisted Engineering](https://brunoarueira.com/blog/reducing-the-bus-factor-with-ai-assisted-engineering)
+
 [That day when DX started to matter to me](https://brunoarueira.com/blog/that-day-when-dx-starts-matter-to-me)
 
 [Cleaning the dust out of here](https://brunoarueira.com/blog/cleaning-dust-out-of-here)
