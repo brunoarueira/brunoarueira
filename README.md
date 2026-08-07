@@ -9,6 +9,8 @@ My name is Bruno, welcome to my self readme ;)
 
 ## Latest blog posts
 <!-- blog starts -->
+[Optimizing a 19 Million Row Pipeline Without Rewriting It](https://brunoarueira.com/blog/optimizing-19-million-rows-pipeline-without-rewriting-it)
+
 [Reducing the Bus Factor with AI-Assisted Engineering](https://brunoarueira.com/blog/reducing-the-bus-factor-with-ai-assisted-engineering)
 
 [That day when DX started to matter to me](https://brunoarueira.com/blog/that-day-when-dx-starts-matter-to-me)
