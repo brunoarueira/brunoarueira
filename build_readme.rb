@@ -10,7 +10,7 @@ end
 
 require 'open-uri'
 
-FEED_URL = 'https://www.brunoarueira.com/feed.xml'
+FEED_URL = 'https://brunoarueira.com/feed.xml'
 README_FILE = 'README.md'
 LATEST_BLOG_POSTS_REGEX = /^<!-- blog starts -->.*<!-- blog ends -->$/im
 
