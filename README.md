@@ -9,6 +9,8 @@ My name is Bruno, welcome to my self readme ;)
 
 ## Latest blog posts
 <!-- blog starts -->
+[Why Every Integration Needs an Owner](https://brunoarueira.com/blog/why-every-integration-needs-an-owner)
+
 [When Both Sides Dial First: A Coordinator-Free Tie-Break for Peer Discovery](https://brunoarueira.com/blog/when-both-sides-dial-first)
 
 [Optimizing a 19 Million Row Pipeline Without Rewriting It](https://brunoarueira.com/blog/optimizing-19-million-rows-pipeline-without-rewriting-it)
