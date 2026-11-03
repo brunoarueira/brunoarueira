@@ -9,6 +9,10 @@ My name is Bruno, welcome to my self readme ;)
 
 ## Latest blog posts
 <!-- blog starts -->
+[From Random UUID to Certificate Fingerprint: Giving Mesh Nodes a Real Identity](https://brunoarueira.com/blog/from-random-uuid-to-certificate-fingerprint)
+
+[Building Internal AI Workflows Instead of AI Products](https://brunoarueira.com/blog/building-internal-ai-workflows-instead-of-ai-products)
+
 [Why Every Integration Needs an Owner](https://brunoarueira.com/blog/why-every-integration-needs-an-owner)
 
 [When Both Sides Dial First: A Coordinator-Free Tie-Break for Peer Discovery](https://brunoarueira.com/blog/when-both-sides-dial-first)
