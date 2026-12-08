@@ -20,7 +20,7 @@ def blog_entries
   URI.open(FEED_URL, 'User-Agent' => 'brunoarueira-readme/1.0') do |rss|
     feed = RSS::Parser.parse(rss)
 
-    feed.items.each do |item|
+    feed.items.take(10).each do |item|
       entries << ["[#{item.title}](#{item.link})"]
     end
   end

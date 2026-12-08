@@ -28,14 +28,6 @@ My name is Bruno, welcome to my self readme ;)
 [That day when DX started to matter to me](https://brunoarueira.com/blog/that-day-when-dx-starts-matter-to-me)
 
 [Cleaning the dust out of here](https://brunoarueira.com/blog/cleaning-dust-out-of-here)
-
-[Using more from database instead of sidekiq workers](https://brunoarueira.com/blog/using-more-from-database-instead-of-sidekiq-workers)
-
-[The double burger connotation on software deliverable](https://brunoarueira.com/blog/the-double-burger-connotation-on-software-deliverable)
-
-[Why code review is so important?](https://brunoarueira.com/blog/why-code-review-is-so-important)
-
-[Hello world, take 4](https://brunoarueira.com/blog/hello-world-take-4)
 <!-- blog ends -->
 
 More on [https://brunoarueira.com/blog](https://brunoarueira.com/blog)
