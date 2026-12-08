@@ -9,6 +9,10 @@ My name is Bruno, welcome to my self readme ;)
 
 ## Latest blog posts
 <!-- blog starts -->
+[Making xlq 2.4x Faster on Large Spreadsheets](https://brunoarueira.com/blog/making-xlq-faster-on-large-spreadsheets)
+
+[Designing Systems That New Engineers Can Understand](https://brunoarueira.com/blog/designing-systems-new-engineers-can-understand)
+
 [From Random UUID to Certificate Fingerprint: Giving Mesh Nodes a Real Identity](https://brunoarueira.com/blog/from-random-uuid-to-certificate-fingerprint)
 
 [Building Internal AI Workflows Instead of AI Products](https://brunoarueira.com/blog/building-internal-ai-workflows-instead-of-ai-products)
