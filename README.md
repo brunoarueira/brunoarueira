@@ -9,15 +9,15 @@ My name is Bruno, welcome to my self readme ;)
 
 ## Latest blog posts
 <!-- blog starts -->
-[Making xlq 2.4x Faster on Large Spreadsheets](https://brunoarueira.com/blog/making-xlq-faster-on-large-spreadsheets)
+[Making xlq 2.4x faster on large spreadsheets](https://brunoarueira.com/blog/making-xlq-faster-on-large-spreadsheets)
 
-[Designing Systems That New Engineers Can Understand](https://brunoarueira.com/blog/designing-systems-new-engineers-can-understand)
+[Designing systems that new engineers can understand](https://brunoarueira.com/blog/designing-systems-new-engineers-can-understand)
 
-[From Random UUID to Certificate Fingerprint: Giving Mesh Nodes a Real Identity](https://brunoarueira.com/blog/from-random-uuid-to-certificate-fingerprint)
+[From random UUID to certificate fingerprint: Giving mesh nodes a real identity](https://brunoarueira.com/blog/from-random-uuid-to-certificate-fingerprint)
 
-[Building Internal AI Workflows Instead of AI Products](https://brunoarueira.com/blog/building-internal-ai-workflows-instead-of-ai-products)
+[Building internal AI workflows instead of AI products](https://brunoarueira.com/blog/building-internal-ai-workflows-instead-of-ai-products)
 
-[Why Every Integration Needs an Owner](https://brunoarueira.com/blog/why-every-integration-needs-an-owner)
+[Why every integration needs an owner](https://brunoarueira.com/blog/why-every-integration-needs-an-owner)
 
 [When Both Sides Dial First: A Coordinator-Free Tie-Break for Peer Discovery](https://brunoarueira.com/blog/when-both-sides-dial-first)
 
